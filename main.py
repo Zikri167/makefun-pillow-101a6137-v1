@@ -1,7 +1,7 @@
 import os
 import sys
 
-ENTRY = "Every night I drool through the left side of my pillow, sweat through the right, then flip it over like the dry middle owes me money."
+ENTRY = "Enough — I'm your pillow, not your sponge: every night you drool through my left side, sweat through my right, then flip me like my dry middle owes you money."
 
 
 def write_entry(path):
